@@ -148,6 +148,13 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .footer{text-align:center;padding:28px 0 16px;border-top:1px solid var(--border);margin-top:28px}
 .footer p{font-size:12px;color:var(--text-dim);line-height:1.6}
 .footer .brand{font-family:var(--mono);color:var(--amber-dim);letter-spacing:0.04em}
+.footer-logo{display:inline-block;margin-bottom:14px;padding:10px 14px;background:#fff;border-radius:10px;line-height:0}
+.footer-logo img{display:block;width:150px;height:auto}
+.footer-logo:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.footer-legal{margin-top:6px;font-size:12px}
+.footer-legal a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px;color:var(--text-muted);text-decoration:underline;text-underline-offset:3px}
+.footer-legal a:hover{color:var(--text)}
+.footer-legal a:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 
 /* ── MODAL ── */
 .modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:100;align-items:center;justify-content:center;padding:24px}
@@ -178,6 +185,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   .how-toggle{font-size:15px}
   .check-fix{font-size:15px}
   .footer p{font-size:14px}
+  .footer-legal{font-size:14px}
   .nextstep{font-size:16px}
   .nextstep code{font-size:14px}
   .nextlink{font-size:15px}
@@ -271,11 +279,21 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   </div>
 
   <div class="footer">
+    <a class="footer-logo" href="https://www.b2stealthysolutions.com/">
+      <img src="/b2-stealthy-solutions-logo.jpg" alt="B2 Stealthy Solutions" width="400" height="337" loading="lazy" decoding="async">
+    </a>
     <p>
       <span class="brand">Fendrisk Security Preflight</span> · Self-Assessment Tool<br>
-      Built by <span class="brand">PromptForce AI</span> · A <span class="brand">B2 Stealthy Solutions</span> product<br>
-      &copy; 2026 B2 Stealthy Solutions &middot; Zero dependencies &middot; Runs in your browser &middot; Your data never leaves your device
+      Built by <span class="brand">PromptForce AI</span>, a brand of <span class="brand">B2 Stealthy Solutions</span><br>
+      &copy; 2026 B2 Stealthy Solutions. All rights reserved.<br>
+      Zero dependencies &middot; Runs in your browser &middot; Your answers never leave your device
     </p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="/legal.html">Preflight terms &amp; privacy</a>
+      <a href="https://www.b2stealthysolutions.com/terms">Terms</a>
+      <a href="https://www.b2stealthysolutions.com/privacy">Privacy</a>
+      <a href="https://www.b2stealthysolutions.com/refunds">Refunds</a>
+    </nav>
   </div>
 
 </div>

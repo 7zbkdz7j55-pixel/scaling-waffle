@@ -1,0 +1,24 @@
+:root{--bg:#1a1a1a;--border:#3a3a3a;--text:#e8e4de;--text-muted:#9a9590;--amber:#e89b3e;
+--font:'Segoe UI',system-ui,-apple-system,sans-serif;--mono:'SF Mono','Cascadia Code','Fira Code','Consolas',monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html{color-scheme:dark}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.65}
+.page{max-width:680px;margin:0 auto;padding:32px 16px 24px}
+.back{margin-bottom:20px;font-family:var(--mono);font-size:13px}
+h1{font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-bottom:10px}
+h2{font-size:18px;font-weight:600;margin:28px 0 8px}
+p,li{color:var(--text-muted)}
+p{margin-bottom:10px}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+em{color:var(--text)}
+.meta{font-size:14px;border-left:2px solid var(--amber);padding-left:12px}
+a{color:var(--amber);text-underline-offset:3px}
+a:hover{color:var(--text)}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.footer{text-align:center;margin-top:40px;padding-top:24px;border-top:1px solid var(--border);font-size:13px}
+.footer-logo{display:inline-block;margin-bottom:12px;padding:8px 12px;background:#fff;border-radius:10px;line-height:0}
+.footer-logo img{display:block;width:130px;height:auto}
+.footer nav a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px;color:var(--text-muted)}
+.footer nav a:hover{color:var(--text)}
+@media(max-width:600px){h1{font-size:22px}}
