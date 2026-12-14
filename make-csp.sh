@@ -51,6 +51,8 @@ if n==0: sys.exit("could not locate script-src/style-src in _headers")
 io.open('_headers','w',encoding='utf-8').write(new)
 print("_headers updated" if new!=s else "_headers already current")
 PY
+  # vercel.json mirrors _headers; regenerate it or the CSP served on Vercel goes stale.
+  ./make-vercel-json.py --write
 else
   printf '%s\n' "$FULL"
 fi
